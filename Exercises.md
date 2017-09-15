@@ -10,4 +10,9 @@ git clone git@github.com:the-paulus/webapp-tutorial.git
 git fetch
 git checkout -b 01-composer-work problem
 ```
-### 01. Composer
+----
+1. Use composer to create a new project and set the following in **composer.json**. When done commit your changes and compare them with the **01-composer-solution** tag.
+  1. Name of the project
+  2. Description
+  3. Keywords
+  4. Add yourself as an author
