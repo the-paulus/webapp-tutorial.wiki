@@ -1,6 +1,6 @@
 By doing the exercises on this page you will be able to better understand how to work with AngularJS, Composer, Git, Laravel, NPM, Webpack, etc. It is not necessary to clone this repository but it can help to work off the exercise branches.
 
-### How to use the repository
+## How to use the repository
 To use the repository as a guide perform the following actions either using the command line or a Git UI such as SourceTree:
 1. Clone the repository.
 2. Fetch all branches and tags.
@@ -11,8 +11,13 @@ git fetch
 git checkout -b 01-composer-work problem
 ```
 ----
-1. Use composer to create a new project and set the following in **composer.json**. When done commit your changes and compare them with the **01-composer-solution** tag.
+### 01. Composer
+Use composer to create a new project and set the following in **composer.json**. When done commit your changes and compare them with the **01-composer-solution** tag.
    1. Name of the project
    2. Description
    3. Keywords
    4. Add yourself as an author
+### 02. User Authentication
+Create a feature that allows a user to login, register, and reset their password. Controllers, models, routes, and templates are required for this to work. 
+### 03. User Groups and Permissions
+Create a model and Controller for Groups and just a model for Permissions. Users should belong to groups and each group has different permissions both of which can be created and assigned by an administrator.
