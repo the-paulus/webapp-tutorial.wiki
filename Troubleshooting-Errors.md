@@ -16,7 +16,7 @@ This error is common when using UTF8mb4 due to the resource requirements.
 
 ### Solution
 There is more than one way to dealing with this error. You can change Laravel's character set from UTF8mb4 to UTF8 in the `config/database.php` file. The below is an example of changing MariaDB/MySQL:
-```
+```php
         'mysql' => [
             'driver' => 'mysql',
             'host' => env('DB_HOST', '127.0.0.1'),
@@ -31,4 +31,39 @@ There is more than one way to dealing with this error. You can change Laravel's 
             'strict' => true,
             'engine' => null,
         ],
+```
+Another way is tell Laravel what the max key length is edit the `app/Providers/AppServiceProvider.php` by adding the following line to the `boot()` method:
+```php
+Schema::defaultStringLength(191);
+```
+If starting a new application, the file will look like this:
+```php
+<?php
+
+namespace App\Providers;
+
+use Illuminate\Support\ServiceProvider;
+
+class AppServiceProvider extends ServiceProvider
+{
+    /**
+     * Bootstrap any application services.
+     *
+     * @return void
+     */
+    public function boot()
+    {
+        //
+    }
+
+    /**
+     * Register any application services.
+     *
+     * @return void
+     */
+    public function register()
+    {
+        //
+    }
+}
 ```
