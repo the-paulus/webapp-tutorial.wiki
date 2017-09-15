@@ -21,3 +21,5 @@ Use composer to create a new project and set the following in **composer.json**.
 Create a feature that allows a user to login, register, and reset their password. Controllers, models, routes, and templates are required for this to work. 
 ### 03. User Groups and Permissions
 Create a model and Controller for Groups and just a model for Permissions. Users should belong to groups and each group has different permissions both of which can be created and assigned by an administrator.
+### 04. Grouping Permissions
+Create a new model that allows a user to assign permissions to a single group of settings. Setting groups should only be assigned to one user group.
