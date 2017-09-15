@@ -67,3 +67,10 @@ class AppServiceProvider extends ServiceProvider
     }
 }
 ```
+The last method is to make changes to the MariaDB/MySQL. This method only works with MariaDB 10.0+ and InnoDB 5.6+.
+```
+innodb_large_prefix=on
+innodb_file_format=on
+innodb_large_prefix=on
+innodb_file_format=Barracuda
+```
