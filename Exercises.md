@@ -25,9 +25,17 @@ Create a feature that allows a user to login, register, and reset their password
 Create a model and Controller for Groups and just a model for Permissions. Users should belong to groups and each group has different permissions both of which can be created and assigned by an administrator. Create a database seeder that will populate the users table with an admin account that belongs to the administrators group. Coding anything for the controllers can be skipped for now.
 
 ### 04. Settings and Group Settings
-Just like users and user groups, create a model for settings and setting groups. Each setting should have a name, description, and a value. Only one setting can be assigned to one setting group. The setting group should have a name and description.
+Just like users and user groups, create a model for settings and setting groups. Each setting should have a name, description, weight, and a value. Only one setting can be assigned to one setting group. The setting group should have a name, description, and weight.
 
 ### 05. Add AngularJS2
+Install the following packages using the `npm` command:
+- @angular/cdk
+- @angular/common
+- @angular/core
+- @angular/material
+- angular-ui-bootstrap
+- rxjs
+- zone.js
 
 ### 06. Create Laravel Resources
 
