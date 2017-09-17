@@ -26,3 +26,16 @@ Create a model and Controller for Groups and just a model for Permissions. Users
 
 ### 04. Settings and Group Settings
 Just like users and user groups, create a model for settings and setting groups. Each setting should have a name, description, and a value. Only one setting can be assigned to one setting group. The setting group should have a name and description.
+
+### 05. Add AngularJS2
+
+### 06. Create Laravel Resources
+
+### 07. Create Angular Views
+
+### 08. PHPUnit Tests
+Write two unit tests that will test the functionality of the user group and the permission models. Things to test for are but not limited to:
+- Creating a user
+- Creating a user as an unauthenticated user
+- Creating a user as a user a user that doesn't have permission to create users.
+- Unauthenticated users cannot access the user
