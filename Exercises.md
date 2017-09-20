@@ -27,7 +27,17 @@ Create a model and Controller for Groups and just a model for Permissions. Users
 ### 04. Settings and Group Settings
 Just like users and user groups, create a model for settings and setting groups. Each setting should have a name, description, weight, and a value. Only one setting can be assigned to one setting group. The setting group should have a name, description, and weight.
 
-### 05. Add AngularJS2
+### 05. Create Laravel Resource Controller
+In the previous exercises you were asked to create models and controllers. For every model that was previously created you will need a resource controller for it. Each resource should have an index, create, store, show, edit, update, and destroy method that returns a JSON object. 
+
+### 06. PHPUnit Tests
+Write two unit tests that will test the functionality of the user group and the permission models. Things to test for are but not limited to:
+- Creating a user
+- Creating a user as an unauthenticated user
+- Creating a user as a user a user that doesn't have permission to create users.
+- Unauthenticated users cannot access the user
+
+### 07. Add AngularJS2
 Install the following packages using the `npm` command:
 - @angular/cdk
 - @angular/common
@@ -37,13 +47,5 @@ Install the following packages using the `npm` command:
 - rxjs
 - zone.js
 
-### 06. Create Laravel Resources
+### 08. Create Angular Views
 
-### 07. Create Angular Views
-
-### 08. PHPUnit Tests
-Write two unit tests that will test the functionality of the user group and the permission models. Things to test for are but not limited to:
-- Creating a user
-- Creating a user as an unauthenticated user
-- Creating a user as a user a user that doesn't have permission to create users.
-- Unauthenticated users cannot access the user
