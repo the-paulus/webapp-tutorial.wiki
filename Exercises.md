@@ -1,4 +1,4 @@
-By doing the exercises on this page you will be able to better understand how to work with AngularJS, Composer, Git, Laravel, NPM, Webpack, etc. It is not necessary to clone this repository but it can help to work off the exercise branches.
+By doing the exercises on this page you will be able to better understand how to work with AngularJS, Composer, Git, Laravel, NPM, Webpack, etc. The repository contains branches relating to the exercises as a last resort if you can not solve the problem through other means.
 
 ## How to use the repository
 To use the repository as a guide perform the following actions either using the command line or a Git UI such as SourceTree:
